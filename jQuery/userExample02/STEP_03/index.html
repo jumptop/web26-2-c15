@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STEP 03 - 경복궁 문화유산 탐방 앱</title>
+<link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+<link rel="stylesheet" href="../assets/palace.css">
+<script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+<script>if(!window.jQuery){document.write('<script src="../vendor/jquery-3.7.1.min.js"><\/script>')}</script>
+<script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+</head><body>
+<div data-role="page" id="home" data-theme="b">
+  <div data-role="header" data-theme="b"><h1>경복궁 문화유산 탐방 앱</h1></div>
+  <div data-role="content" class="ui-content"><div class="hero"><img src="../assets/scene-01.jpg" alt="경복궁 광화문을 그린 교육용 일러스트"><div class="hero-caption"><strong>서울의 궁궐, 모바일로 탐방하기</strong><small>이미지·영상·오디오를 다루는 jQuery Mobile 실습</small></div></div>
+    <p class="explain">목록에서 탐방할 콘텐츠를 선택하세요. 모든 시각 자료는 교육용으로 제작된 예시 이미지입니다.</p>
+    <ul data-role="listview" data-inset="true" data-theme="b"><li><a href="#intro">궁궐 소개</a></li><li><a href="#movie" data-rel="dialog" data-transition="pop">궁궐 영상</a></li><li><a href="#music1" data-rel="dialog" data-transition="pop">궁궐 음악</a></li><li><a href="#gallery">궁궐 사진</a></li></ul>
+    <div class="section-box"><span class="badge-inline">STEP 03</span><p class="explain">모든 메뉴 + 사진 갤러리 + 확대 팝업를 직접 구현합니다.</p></div></div>
+  <div data-role="footer" data-position="fixed" data-theme="b"><h4>경복궁 문화유산 탐방 · jQuery Mobile 3단계 실습</h4></div>
+</div><div data-role="page" id="intro" data-theme="b">
+  <div data-role="header" data-theme="b"><a href="#home" data-icon="back" data-direction="reverse">홈</a><h1>경복궁 소개</h1></div>
+  <div data-role="content" class="ui-content"><img class="intro-photo" src="../assets/scene-02.jpg" alt="경복궁 근정전을 그린 교육용 일러스트">
+    <div data-role="collapsible-set" data-theme="b" data-content-theme="a">
+      <div data-role="collapsible" data-collapsed="false"><h3>경복궁의 역사</h3><div class="collapsible-body"><p>경복궁은 1395년 조선 왕조의 법궁으로 창건되었습니다. 임진왜란 때 소실된 뒤 19세기 고종 때 중건되어 오늘날 한국 궁궐 문화를 대표하는 공간입니다.</p></div></div>
+      <div data-role="collapsible"><h3>경복궁의 주요 건축물</h3><div class="collapsible-body"><p>광화문은 궁궐의 정문, 근정전은 국가 의례가 이루어진 정전입니다. 경회루는 연회 공간이며 향원정은 연못의 정자입니다.</p></div></div>
+      <div data-role="collapsible"><h3>관람 예절</h3><div class="collapsible-body"><p>지정된 관람 동선을 따라 이동하고 문화유산에 손상을 주지 않습니다. 다른 관람객을 배려하고 유적 보호 안내를 준수합니다.</p></div></div>
+    </div>
+    <p class="media-foot">문화유산 소개의 교육용 요약이며 실제 관람 정보는 궁능유적본부 공식 안내를 확인하세요.</p></div>
+  <div data-role="footer" data-position="fixed" data-theme="b"><h4>경복궁 문화유산 탐방 · jQuery Mobile 3단계 실습</h4></div>
+</div><div data-role="page" id="movie" data-theme="b" data-dialog="true">
+  <div data-role="header" data-theme="b"><h1>경복궁 영상</h1></div>
+  <div data-role="content" class="ui-content"><div class="media-label">외부 영상 · 국가유산청 경복궁 온라인 탐방</div>
+          <iframe class="media-frame" title="국가유산청 경복궁 온라인 탐방 영상" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/ItHgCMU200o"></iframe>
+          <p class="media-foot">외부 영상은 인터넷 연결과 제공자 재생 정책에 영향을 받습니다. 재생되지 않으면 <a href="https://www.youtube.com/watch?v=ItHgCMU200o" target="_blank" rel="noopener noreferrer">유튜브에서 원본 영상 보기</a>를 선택하세요.</p>
+          <div class="media-label">로컬 MP4 · 궁궐 이미지 투어</div>
+          <video controls playsinline preload="metadata" poster="../assets/scene-03.jpg">
+            <source src="../assets/palace-tour.mp4" type="video/mp4">
+            현재 브라우저는 HTML5 동영상 재생을 지원하지 않습니다.
+          </video>
+          <p class="media-foot">실습 제공 파일 palace-tour.mp4는 경복궁을 주제로 제작한 교육용 이미지 슬라이드 동영상입니다.</p>
+          <a href="#home" data-role="button" data-icon="back" data-direction="reverse">처음으로</a></div>
+  <div data-role="footer" data-position="fixed" data-theme="b"><h4>경복궁 문화유산 탐방 · jQuery Mobile 3단계 실습</h4></div>
+</div><div data-role="page" id="music1" data-theme="b" data-dialog="true">
+  <div data-role="header" data-theme="b"><h1>경복궁 음악 1</h1></div>
+  <div data-role="content" class="ui-content"><h2 class="dialog-title">궁궐 테마 음악 ①</h2><div class="media-label">첫 번째 교육용 연주곡</div>
+          <audio controls preload="metadata"><source src="../assets/palace-melody-1.mp3" type="audio/mpeg">오디오를 지원하지 않습니다.</audio>
+          <img class="cover" src="../assets/scene-10.jpg" alt="경복궁 정원 일러스트">
+          <p class="media-foot">실습을 위해 생성한 짧은 창작 연주곡입니다. 전통 음악 원곡을 사용하지 않았습니다.</p>
+          <div class="music-next"><a href="#home" data-direction="reverse">이전 · 홈</a><a href="#music2" data-rel="dialog" data-transition="slide">다음 음악</a></div></div>
+  <div data-role="footer" data-position="fixed" data-theme="b"><h4>경복궁 문화유산 탐방 · jQuery Mobile 3단계 실습</h4></div>
+</div><div data-role="page" id="music2" data-theme="b" data-dialog="true">
+  <div data-role="header" data-theme="b"><h1>경복궁 음악 2</h1></div>
+  <div data-role="content" class="ui-content"><h2 class="dialog-title">궁궐 테마 음악 ②</h2><div class="media-label">두 번째 교육용 연주곡</div>
+          <audio controls preload="metadata"><source src="../assets/palace-melody-2.mp3" type="audio/mpeg">오디오를 지원하지 않습니다.</audio>
+          <img class="cover" src="../assets/scene-12.jpg" alt="저녁의 경복궁 일러스트">
+          <p class="media-foot">audio 태그의 controls, preload와 MP3 상대 경로를 실습합니다.</p>
+          <div class="music-next"><a href="#music1" data-rel="dialog" data-direction="reverse">이전 음악</a><a href="#home">처음으로</a></div></div>
+  <div data-role="footer" data-position="fixed" data-theme="b"><h4>경복궁 문화유산 탐방 · jQuery Mobile 3단계 실습</h4></div>
+</div><div data-role="page" id="gallery" data-theme="b">
+  <div data-role="header" data-theme="b"><a href="#home" data-icon="back" data-direction="reverse">홈</a><h1>경복궁 갤러리</h1></div>
+  <div data-role="content" class="ui-content"><p class="explain">이미지 12개를 2열로 배치합니다. 사진을 선택하면 팝업에서 큰 이미지로 확인할 수 있습니다.</p>
+        <ul class="photo-grid"><li><a class="photo-link" href="#galleryPopup" data-rel="popup" data-position-to="window" data-transition="pop" data-src="../assets/scene-01.jpg" data-title="광화문"><img src="../assets/scene-01.jpg" alt="광화문 일러스트" loading="lazy"><span class="name">01 · 광화문</span></a></li><li><a class="photo-link" href="#galleryPopup" data-rel="popup" data-position-to="window" data-transition="pop" data-src="../assets/scene-02.jpg" data-title="근정전"><img src="../assets/scene-02.jpg" alt="근정전 일러스트" loading="lazy"><span class="name">02 · 근정전</span></a></li><li><a class="photo-link" href="#galleryPopup" data-rel="popup" data-position-to="window" data-transition="pop" data-src="../assets/scene-03.jpg" data-title="경회루"><img src="../assets/scene-03.jpg" alt="경회루 일러스트" loading="lazy"><span class="name">03 · 경회루</span></a></li><li><a class="photo-link" href="#galleryPopup" data-rel="popup" data-position-to="window" data-transition="pop" data-src="../assets/scene-04.jpg" data-title="향원정"><img src="../assets/scene-04.jpg" alt="향원정 일러스트" loading="lazy"><span class="name">04 · 향원정</span></a></li><li><a class="photo-link" href="#galleryPopup" data-rel="popup" data-position-to="window" data-transition="pop" data-src="../assets/scene-05.jpg" data-title="흥례문"><img src="../assets/scene-05.jpg" alt="흥례문 일러스트" loading="lazy"><span class="name">05 · 흥례문</span></a></li><li><a class="photo-link" href="#galleryPopup" data-rel="popup" data-position-to="window" data-transition="pop" data-src="../assets/scene-06.jpg" data-title="궁궐 담장"><img src="../assets/scene-06.jpg" alt="궁궐 담장 일러스트" loading="lazy"><span class="name">06 · 궁궐 담장</span></a></li><li><a class="photo-link" href="#galleryPopup" data-rel="popup" data-position-to="window" data-transition="pop" data-src="../assets/scene-07.jpg" data-title="봄의 궁궐"><img src="../assets/scene-07.jpg" alt="봄의 궁궐 일러스트" loading="lazy"><span class="name">07 · 봄의 궁궐</span></a></li><li><a class="photo-link" href="#galleryPopup" data-rel="popup" data-position-to="window" data-transition="pop" data-src="../assets/scene-08.jpg" data-title="북악산과 고궁"><img src="../assets/scene-08.jpg" alt="북악산과 고궁 일러스트" loading="lazy"><span class="name">08 · 북악산과 고궁</span></a></li><li><a class="photo-link" href="#galleryPopup" data-rel="popup" data-position-to="window" data-transition="pop" data-src="../assets/scene-09.jpg" data-title="전각의 기와"><img src="../assets/scene-09.jpg" alt="전각의 기와 일러스트" loading="lazy"><span class="name">09 · 전각의 기와</span></a></li><li><a class="photo-link" href="#galleryPopup" data-rel="popup" data-position-to="window" data-transition="pop" data-src="../assets/scene-10.jpg" data-title="왕실의 정원"><img src="../assets/scene-10.jpg" alt="왕실의 정원 일러스트" loading="lazy"><span class="name">10 · 왕실의 정원</span></a></li><li><a class="photo-link" href="#galleryPopup" data-rel="popup" data-position-to="window" data-transition="pop" data-src="../assets/scene-11.jpg" data-title="경회루 연못"><img src="../assets/scene-11.jpg" alt="경회루 연못 일러스트" loading="lazy"><span class="name">11 · 경회루 연못</span></a></li><li><a class="photo-link" href="#galleryPopup" data-rel="popup" data-position-to="window" data-transition="pop" data-src="../assets/scene-12.jpg" data-title="저녁의 고궁"><img src="../assets/scene-12.jpg" alt="저녁의 고궁 일러스트" loading="lazy"><span class="name">12 · 저녁의 고궁</span></a></li></ul>
+        <div data-role="popup" id="galleryPopup" data-overlay-theme="b" data-theme="a" data-dismissible="true">
+           <img id="largePhoto" src="../assets/scene-01.jpg" alt="확대 이미지"><p id="largeTitle">광화문</p>
+           <button id="closePopup" type="button" data-inline="true" data-mini="true">닫기</button>
+        </div></div>
+  <div data-role="footer" data-position="fixed" data-theme="b"><h4>경복궁 문화유산 탐방 · jQuery Mobile 3단계 실습</h4></div>
+</div>
+<script src="../assets/palace.js"></script>
+</body></html>
